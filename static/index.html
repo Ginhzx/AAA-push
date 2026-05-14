@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>A股资讯推送</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- 顶部标题栏 -->
+    <header id="header">
+      <button id="btn-back" class="hidden">&larr;</button>
+      <h1 id="header-title">我的关注</h1>
+      <button id="btn-refresh" class="icon-btn">&#x21bb;</button>
+    </header>
+
+    <!-- 主内容区 -->
+    <main id="main-content"></main>
+
+    <!-- 底部导航 -->
+    <nav id="bottom-nav">
+      <button data-page="watchlist" class="nav-btn active">
+        <span class="nav-icon">&#9733;</span>
+        <span class="nav-label">关注</span>
+      </button>
+      <button data-page="search" class="nav-btn">
+        <span class="nav-icon">&#9740;</span>
+        <span class="nav-label">搜索</span>
+      </button>
+      <button data-page="settings" class="nav-btn">
+        <span class="nav-icon">&#9881;</span>
+        <span class="nav-label">设置</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

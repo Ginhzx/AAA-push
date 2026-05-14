@@ -1,0 +1,15 @@
+{
+  "name": "stock-push",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A股股票资讯微信推送工具",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:init": "wrangler d1 execute stock-push-db --file=schema.sql",
+    "db:local": "wrangler d1 execute stock-push-db --file=schema.sql --local"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}

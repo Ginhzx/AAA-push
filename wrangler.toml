@@ -1,0 +1,21 @@
+name = "stock-push"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+# D1 数据库绑定（部署前需要在 Cloudflare 创建 D1 数据库，然后把 database_id 填进来）
+[[d1_databases]]
+binding = "DB"
+database_name = "stock-push-db"
+database_id = "YOUR_D1_DATABASE_ID"
+
+# 定时任务（UTC 时间，北京时间需 -8 小时）
+# 每天北京时间凌晨 3:00 同步股票库 → UTC 19:00
+# 每 10 分钟抓取一次资讯 → */10 * * * *
+[triggers]
+crons = ["0 19 * * *", "*/10 * * * *"]
+
+# 环境变量（敏感密钥）
+[vars]
+WXPUSHER_APPTOKEN = ""
+DEEPSEEK_API_KEY = ""
+TAVILY_API_KEY = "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"
